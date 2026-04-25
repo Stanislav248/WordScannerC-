@@ -1,2 +1,0 @@
-# WordScannerC-
-for itstep
